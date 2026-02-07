@@ -1,0 +1,11 @@
+streamlit
+torch
+torchaudio
+openai-whisper
+numpy
+ffmpeg-python
+langchain
+langchain_community
+transformers
+edge-tts
+soundfile
